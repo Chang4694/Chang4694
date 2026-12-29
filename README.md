@@ -1,4 +1,4 @@
-# Chandraprakash Choudhary — Staff Cloud & DevOps Engineer
+# Chandraprakash Choudhary — Staff Cloud Engineer
 **AWS Solutions Architect – Professional** | **Azure Administrator Associate** | **6+ Years Production Cloud Ops**
 [LinkedIn](https://www.linkedin.com/in/chandraprakash-c) · cchoudhary4694@gmail.com
 
